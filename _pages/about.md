@@ -14,7 +14,7 @@ redirect_from:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zhoushun Yu | Xi’an Jiaotong University</title>
+  <title>Zhoushun Yu's Homepage</title>
   <meta name="description" content="Zhoushun Yu studies statistics at Xi’an Jiaotong University and works on computer vision, generative modeling and world models.">
   <style>/* Colors and the main page width */
 :root {
