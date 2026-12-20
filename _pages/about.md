@@ -271,7 +271,7 @@ dialog::backdrop { background: rgb(0 0 0 / 56%) }
     <main>
       <!-- Biography -->
       <section class="bio" aria-label="About me">
-        <p>I am an M.Sc. student in Statistics at <a href="https://en.xjtu.edu.cn/">Xi’an Jiaotong University</a>, advised by <a href="https://xuxy09.github.io/">Prof. Xiangyu Xu</a>.</p>
+        <p>I am an M.Sc. student in Statistics at Xi’an Jiaotong University, advised by <a href="https://xuxy09.github.io/">Prof. Xiangyu Xu</a>.</p>
         <p>My research interests include computer vision, generative modeling, and world models.</p>
       </section>
 
