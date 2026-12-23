@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhoushun Yu's Homepage</title>
+  <meta name="description" content="Zhoushun Yu studies statistics at Xi’an Jiaotong University and works on computer vision, generative modeling and world models.">
+  <link rel="canonical" href="https://zhoushun-yu.github.io/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body id="about">
+  <header>
+    <div class="container bar">
+      <nav aria-label="Sections">
+        <a href="#about">About Me</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+      </nav>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M21 14A9.4 9.4 0 0 1 10 3a9.25 9.25 0 1 0 11 11Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="container columns">
+    <!-- Profile and contact links -->
+    <aside aria-label="Profile">
+      <img class="portrait" src="/assets/images/profile.webp" alt="A wanderer looking over the misty mountains" width="850" height="850">
+      <div class="identity">
+        <h1>Zhoushun Yu</h1>
+        <p>M.Sc. Student in Statistics</p>
+        <p>Xi’an Jiaotong University</p>
+        <ul class="contact">
+          <li class="location">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+            Xi’an, China
+          </li>
+          <li class="email">
+            <button type="button" id="copy-email" title="Copy email address" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+              <span class="address">zhoushun478@gmail.com</span><span class="short">Copy email</span>
+            </button>
+            <span id="email-status" role="status" aria-live="polite"></span>
+            <input id="email-fallback" type="text" readonly hidden aria-label="Email address for manual copying">
+          </li>
+          <li><a href="https://github.com/Zhoushun-Yu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c0-1.4.4-2.2 1-2.7-4.2-.4-7-2-7-6.5 0-1.8.7-3.2 1.8-4.3-.4-1.1-.4-2.3 0-3.5C6.3 2 8 3 9 3.8a14 14 0 0 1 6 0C16.2 3 17.8 2 19.2 2c.4 1.2.4 2.4 0 3.5A5.8 5.8 0 0 1 21 10c0 4.3-2.8 6-7 6.3.6.5 1 1.3 1 2.7v3M9 20c-5 1.5-4-3-7-3.5"/></svg>
+            GitHub
+          </a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+      <!-- Biography -->
+      <section class="bio" aria-label="About me">
+        <p>I am an M.Sc. student in Statistics at Xi’an Jiaotong University, advised by <a href="https://xuxy09.github.io/">Prof. Xiangyu Xu</a>.</p>
+        <p>My research interests include computer vision, generative modeling, and world models.</p>
+      </section>
+
+      <!-- News, newest first -->
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news">
+          <li><time datetime="2026-12">2026.12</time><span>Our paper <a href="#qqworld">QQWorld</a> was accepted at <strong>AAAI 2027</strong>.</span></li>
+        </ul>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <!-- Each paper is an article. Keep the IDs unique when adding a new one. -->
+        <article id="qqworld">
+          <div class="paper">
+            <button class="figure" aria-label="Enlarge the QQWorld comparison" aria-haspopup="dialog"><img class="plot" src="/assets/images/qqworld.webp" alt="Mean QQ RMSE on Two-Room was 0.157 for LeWM and 0.121 for QQWorld." width="1143" height="718"></button>
+            <div class="details">
+              <h3>QQWorld: Quantile-Quantile Matching for World Model Regularization</h3>
+              <p><strong>Zhoushun Yu</strong>, Xiaoyu Hu, Xiangyu Xu</p>
+              <p class="venue">AAAI Conference on Artificial Intelligence, 2027</p>
+              <div class="resources">
+                <a href="https://arxiv.org/abs/2607.28415">arXiv</a>
+                <a href="https://github.com/Zhoushun-Yu/QQWorld">Code</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="degree">
+          <div><strong>M.Sc. in Statistics</strong><p>Xi’an Jiaotong University</p></div>
+          <span>Sep 2025 – Present</span>
+        </div>
+        <div class="degree">
+          <div><strong>B.Sc. in Mathematics and Applied Mathematics</strong><p>Xi’an Jiaotong University</p></div>
+          <span>Sep 2021 – Jun 2025</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="viewer" aria-label="Enlarged publication figure">
+    <form method="dialog"><button>Close</button></form>
+    <div class="enlargement"></div>
+  </dialog>
+</body>
+</html>
